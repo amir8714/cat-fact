@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffaf0;
+  color: #333;
+}
+
+.center {
+  text-align: center;
+  padding: 50px;
+}
+
+.fact-card {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  background: #EEEFE0;
+}
+
+.button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background: #819A91;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
